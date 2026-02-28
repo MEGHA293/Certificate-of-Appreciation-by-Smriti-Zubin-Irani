@@ -1,1 +1,1 @@
-# Certicifate-of-Appreciation-by-Smriti-Zubin-Irani
+# Certificate-of-Appreciation-by-Smriti-Zubin-Irani
